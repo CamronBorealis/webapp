@@ -1384,6 +1384,42 @@
       "wiki": "https://www.elektroda.com/rtvforum/topic4046718.html"
     },
     {
+      "vendor": "Prime",
+      "bDetailed": "0",
+      "name": "Prime WiFi Smart Outdoor Outlets + Remote control from Costco",
+      "model": "CCRCOWF32PK",
+      "chip": "BK7231N",
+      "board": "CB2S",
+      "flags": "1024",
+      "keywords": ["external", "outside", "Plug", "socket", "One Button"],
+      "pins": {
+        "6": "Btn;1",
+        "7": "LED_n;1",
+        "8": "Rel;1"
+      },
+      "command": "",
+      "image": "",
+      "wiki": ""
+    },
+    {
+      "vendor": "Prime",
+      "bDetailed": "0",
+      "name": "Prime WiFi Smart Outdoor Outlets + Remote control from Costco",
+      "model": "CCRCOWF32PK",
+      "chip": "BK7238",
+      "board": "T1-2S-NL",
+      "flags": "1024",
+      "keywords": ["external", "outside", "Plug", "socket", "One Button"],
+      "pins": {
+        "6": "LED_n;1",
+        "8": "Rel;1",
+        "26": "Btn;1"
+      },
+      "command": "",
+      "image": "",
+      "wiki": ""
+    },
+    {
       "vendor": "Hama",
       "bDetailed": "0",
       "name": "16A WiFi Socket with Power Metering 3680W (EU)",
