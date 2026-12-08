@@ -1387,7 +1387,25 @@
       "vendor": "Prime",
       "bDetailed": "0",
       "name": "Prime WiFi Smart Outdoor Outlets + Remote control from Costco",
-      "model": "CCRCOWF2PK",
+      "model": "CCRCOWF32PK",
+      "chip": "BK7231N",
+      "board": "CB2S",
+      "flags": "1024",
+      "keywords": ["external", "outside", "Plug", "socket", "One Button"],
+      "pins": {
+        "6": "Btn;1",
+        "7": "LED_n;1",
+        "8": "Rel;1"
+      },
+      "command": "",
+      "image": "",
+      "wiki": ""
+    },
+    {
+      "vendor": "Prime",
+      "bDetailed": "0",
+      "name": "Prime WiFi Smart Outdoor Outlets + Remote control from Costco",
+      "model": "CCRCOWF32PK",
       "chip": "BK7238",
       "board": "T1-2S-NL",
       "flags": "1024",
@@ -1398,7 +1416,7 @@
         "26": "Btn;1"
       },
       "command": "",
-      "image": "https://obrazki.elektroda.pl/7382316300_1712211576.jpg",
+      "image": "",
       "wiki": ""
     },
     {
